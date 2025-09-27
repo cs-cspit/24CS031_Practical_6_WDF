@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration Form</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>Student Registration</h2>
+    <form action="process.php" method="POST">
+      <label>Name:</label>
+      <input type="text" name="name" required>
+
+      <label>Email:</label>
+      <input type="email" name="email" required>
+
+      <label>Password:</label>
+      <input type="password" name="password" required>
+
+      <label>Gender:</label>
+      <div class="gender">
+        <input type="radio" name="gender" value="Male" required> Male
+        <input type="radio" name="gender" value="Female" required> Female
+      </div>
+
+      <label>Course:</label>
+      <select name="course" required>
+        <option value="">--Select--</option>
+        <option value="B.Tech (CSE)">B.Tech (CSE)</option>
+        <option value="B.Tech (ECE)">B.Tech (ECE)</option>
+        <option value="B.Tech (ME)">B.Tech (ME)</option>
+      </select>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+</body>
+</html>
